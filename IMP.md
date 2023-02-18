@@ -1,9 +1,11 @@
 ## Building IMP in K
 
 * Arithmetic
-  * Functional - in sort int
+  * Functional eval - in sort int
   * Rewriting / strictness - semantic step
-* Statements
 * Variables / state
+  * Statements syntax, lists
+  * Configurations and program state
+  * Multiple cell rules
 * Simple control flow
 * ...
